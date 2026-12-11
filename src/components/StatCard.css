@@ -1,0 +1,44 @@
+/** Statistic card used on the dashboard. */
+
+.stat-card {
+  padding: 16px 18px 14px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.stat-label {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.stat-value {
+  margin: 8px 0 4px;
+  color: var(--text-strong);
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.stat-note {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.tone-good {
+  box-shadow: inset 3px 0 0 var(--accent), var(--shadow);
+}
+
+.tone-attention {
+  box-shadow: inset 3px 0 0 var(--medium), var(--shadow);
+}
+
+.tone-attention .stat-note {
+  color: var(--medium);
+  font-weight: 650;
+}
